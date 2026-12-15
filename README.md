@@ -1,232 +1,221 @@
-# 이호영 | AI·데이터 포트폴리오 · AI & Data Portfolio
+# Lee Ho-young | AI & Data Portfolio
 
-**AI와 데이터로 아이디어를 구체적인 결과물로 구현합니다.**<br>
-**I use AI and data to turn ideas into tangible outcomes.**
+**I use AI and data to turn ideas into practical, testable outcomes.**
 
-목적에 맞게 도구를 고르고, 결과를 꼼꼼히 살피며 다듬습니다.<br>
-I choose the right tools for each problem, then test and refine the results.
+I select tools according to the problem, examine the results carefully, and refine the work through testing and iteration. This portfolio highlights projects in conversational AI, childcare documentation, Korean Sign Language (KSL), and text analytics.
 
-[Notion](https://app.notion.com/p/4091f16ffcf08115a1a7f27daf54e656)<br>
-**자격·어학 · Certifications & Language**<br>
-ADsP (2024.09) · SQLD (2025.04) · OPIc AL (2026.07)<br>
+[Portfolio materials on Notion](https://app.notion.com/p/4091f16ffcf08115a1a7f27daf54e656)<br>
+**Certifications and language**<br>
+ADsP (Advanced Data Analytics Semi-Professional, Korea; 2024.09) · SQLD (SQL Developer, Korea; 2025.04) · OPIc Advanced Low (2026.07)<br>
 AWS Certified Cloud Practitioner (CLF-C02, 2026.11)
 
-## 목차 · Contents
+## Contents
 
-- [사용 기술 · Technical Skills](#technical-skills)
-- [사기방지위원회 · AI-Powered Game for Financial Scam Awareness](#fraud-awareness-game)
-- [BODAM · AI Agents for Childcare Records and Weekly Planning](#bodam-childcare-ai)
-- [한국어 → 한국수어 Gloss · Korean-to-KSL Gloss Generation](#ksl-gloss-generation)
-- [증권사 텍스트 데이터 분석 · Text Analysis of Brokerage Blogs and Investor Forums](#brokerage-text-analysis)
-- [프로젝트 기록 · Project Archive](#project-archive)
+- [Technical Skills](#technical-skills)
+- [AI-Powered Game for Financial Scam Awareness](#fraud-awareness-game)
+- [BODAM: AI Agents for Childcare Records and Weekly Planning](#bodam-childcare-ai)
+- [Korean-to-KSL Gloss Generation](#ksl-gloss-generation)
+- [Text Analysis of Brokerage Blogs and Investor Forums](#brokerage-text-analysis)
+- [Project Archive](#project-archive)
 
 <a id="technical-skills"></a>
-## 사용 기술 · Technical Skills
+## Technical Skills
 
-| 분야 · Area | 사용 기술·도구 · Tools | 프로젝트 적용 · Applied in Projects |
+| Area | Tools and technologies | How I applied them |
 | --- | --- | --- |
-| 데이터 수집·처리 · Data Collection & Processing | <img src="portfolio/assets/skills/data-processing.svg" alt="Python · pandas · Selenium · Kiwi · soynlp" width="480"> | 수어 학습 입력 정리 · 블로그 수집·텍스트 정리<br>Preparing sign-language training data · scraping blogs and cleaning text |
-| 모델 파인튜닝 · Model Fine-Tuning | <img src="portfolio/assets/skills/model-finetuning.svg" alt="PyTorch · Transformers · PEFT / LoRA" width="480"> | pko-T5-base 기반 Text2Gloss 학습<br>Training Text2Gloss with pko-T5-base |
-| AI 대화·웹 구현 · AI Conversation & Web Development | <img src="portfolio/assets/skills/ai-web.svg" alt="Gemini API · React · JavaScript · TypeScript" width="480"> | AI 대화 연동 · 웹 게임 공동 개발<br>Integrating AI conversations · co-developing a web game |
-| 분석·협업 · Analysis & Collaboration | <img src="portfolio/assets/skills/analysis-collaboration.svg" alt="SQL(SQLD) · TF-IDF · Git · GitHub" width="480"> | TF-IDF 주제 비교 · Git/GitHub 변경 이력 관리<br>Comparing topics with TF-IDF · tracking changes with Git/GitHub |
-| AI 개발 도구 · AI Development Tools | <img src="portfolio/assets/skills/ai-tools.svg" alt="ChatGPT · Codex · Gemini" width="480"> | 구현 보조 · 오류 재현·검사 기준 정리<br>Supporting implementation · reproducing issues and defining validation criteria |
+| Data collection and processing | <img src="portfolio/assets/skills/data-processing.svg" alt="Python · pandas · Selenium · Kiwi · soynlp" width="480"> | Prepared sign-language training data; collected brokerage blog posts and cleaned text |
+| Model fine-tuning | <img src="portfolio/assets/skills/model-finetuning.svg" alt="PyTorch · Transformers · PEFT / LoRA" width="480"> | Fine-tuned pko-T5-base for Korean-to-KSL text-to-gloss generation |
+| AI conversations and web development | <img src="portfolio/assets/skills/ai-web.svg" alt="Gemini API · React · JavaScript · TypeScript" width="480"> | Integrated AI conversations and co-developed a browser-based game |
+| Analysis and collaboration | <img src="portfolio/assets/skills/analysis-collaboration.svg" alt="SQL(SQLD) · TF-IDF · Git · GitHub" width="480"> | Compared topics with TF-IDF and tracked project changes with Git and GitHub |
+| AI development tools | <img src="portfolio/assets/skills/ai-tools.svg" alt="ChatGPT · Codex · Gemini" width="480"> | Used AI tools to support implementation, reproduce issues, and define validation criteria |
 
 ---
 
 <a id="fraud-awareness-game"></a>
-## 01 · [사기방지위원회](https://github.com/hoyhoy1227/whatfraud) | AI-Powered Game for Financial Scam Awareness
+## 01 · [AI-Powered Game for Financial Scam Awareness](https://github.com/hoyhoy1227/whatfraud)
 
-AI 캐릭터와 실시간으로 대화하며 스마트폰 금융사기에 대응하는 웹 게임입니다. 플레이를 마치면 무엇을 확인하고 어떤 선택을 했는지 맞춤 보고서로 돌아봅니다.
+A browser-based educational game that helps players practice responding to smartphone-enabled financial scams. Players talk with AI-driven characters, inspect information, and choose what to do. After a playthrough, the game provides a personalized report that reviews the player’s checks, decisions, and actions.
 
-> **진행 형태** · 공모전 참가 · 2인 공동 개발<br>
-> **참여 역할** · 시나리오 기획, 대화 기능 구현, 플레이 테스트, Suno 음악 작업<br>
-> **활동 기간** · 2026.08–2026.09
+> **Format** · Competition entry · Co-developed by a two-person team<br>
+> **My role** · Scenario design, conversation feature implementation, playtesting, and music production with Suno<br>
+> **Project period** · 2026.08–2026.09
 
-### 주요 기여 및 결과 · Key Contributions & Outcomes
+### Key Contributions and Outcomes
 
-- 세 가지 금융사기 시나리오에서 플레이어가 AI 캐릭터와 대화하고 대응을 선택하는 게임을 공동 개발했습니다.<br>
-  Co-developed a game featuring three financial-scam scenarios in which players ask AI characters questions and choose how to respond.
-- 게임은 플레이어의 확인 내용과 선택, 게임 내 행동을 바탕으로 맞춤형 사후 보고서를 제공합니다.<br>
-  The game generates a personalized post-game report based on what players verify, their decisions, and their in-game actions.
-- 시나리오 기획, 대화 기능 구현, 플레이 테스트를 맡았으며 Suno를 활용한 음악 제작에도 참여했습니다.<br>
-  Contributed to scenario design, conversation feature implementation, playtesting, and music creation using Suno.
+- Co-developed three interactive financial-scam scenarios in which players question AI characters and decide how to respond.
+- Designed a personalized post-game report based on the information players checked, the decisions they made, and their in-game actions.
+- Contributed to scenario design, implementation of the conversation feature, and playtesting; also helped create music using Suno.
 
-### AI와 대화하고 대응 고르기 · Talk to AI Characters and Choose a Response
+### Talk to Characters and Choose a Response
 
-지인의 이름으로 온 부탁 → 투자 자료방의 안내와 추가 비용 요구 → 피해금을 돌려주겠다는 연락으로 이어지는 세 상황을 만납니다. 주요 대화 장면에서 직접 질문하거나 게임 속 기록을 보내면, AI 캐릭터가 인물과 상황에 맞게 답합니다.
+The scenarios follow three stages of a scam: a request made in the name of someone the player knows, instructions and additional payment demands in an investment chat room, and a follow-up message claiming that lost money can be recovered. At key moments, players can ask questions or share in-game records. The AI character responds according to the character and the current situation.
 
-연락처·돈을 받을 사람·안내 자료를 비교하고, 확인·보류·차단·가상 송금 등을 선택합니다.
+Players compare details such as contact information, payment recipients, and guidance materials. They can choose to verify information, wait, block a contact, or make a simulated transfer. The gameplay loop is:
 
-**질문하기 → 답변과 기록 비교 → 대응 선택 → 맞춤 보고서 → 다른 대응 연습**
+**Ask questions → compare answers and records → choose a response → review a personalized report → replay with a different response**
 
-### 내 선택에 맞춘 보고서 · A Personalized Post-Game Report
+### A Personalized Post-Game Report
 
-무엇을 먼저 확인했는지, 가상 송금했는지, 증거를 남겼는지를 바탕으로 잘한 대응과 주의할 점을 짚어 줍니다.
+The report reviews what the player checked first, whether they made a simulated transfer, and whether they saved evidence. It highlights effective actions as well as decisions that may deserve a second look.
 
-| 플레이에서 한 말과 행동 | 보고서에서 돌아볼 내용 |
+| Example from the playthrough | What the report can help the player review |
 | --- | --- |
-| ‘확인하겠다’고 답한 뒤 가상 송금 | 말과 행동이 달랐던 지점 |
-| 단서를 확인하거나 증거를 남긴 기록 | 무엇을 언제 확인하고 어떻게 대응했는지 |
+| The player says they will verify a request, then makes a simulated transfer | A mismatch between what the player said and what they did |
+| The player checks a clue or saves evidence | What was verified, when it was checked, and how the player responded |
 
-보고서는 플레이 기록과 정해진 분석 규칙으로 구성합니다. 선택 직전으로 되감아 다른 대응을 해 보고, 원래 결과와 비교할 수 있습니다.
+The report is generated from the playthrough record using predefined analysis rules. Players can rewind to just before a decision, try another response, and compare the outcomes.
 
-### 플레이 중 발견한 대화 오류 · Conversation Issues Found During Playtesting
+### Conversation Issues Found During Playtesting
 
-플레이 중 관찰한 오류와 수정 내용을 정리했습니다. 일부 수정은 실제 응답을 다시 확인해야 합니다.
+The following issues were observed during playtesting, along with the changes made to address them. Some fixes still require confirmation against live AI responses.
 
-| 입력·상황 | 생긴 문제 | 고친 내용 |
+| Player input or situation | Issue observed | Change made |
 | --- | --- | --- |
-| 추가 송금을 이미 멈췄다고 알림 | AI가 이미 끝낸 행동을 다시 권함 | 플레이어가 마친 행동과 현재 사건 단계를 프롬프트에 반영 |
-| 사칭 연락을 실제 준호에게 알림 | 준호 본인과 대화 중인데 다른 연락처로 다시 확인하라고 답함 | 캐릭터가 아는 사실과 플레이어가 이미 한 행동을 답변에 반영 |
-| 지수에게 ‘수익 인증 글’을 첨부해 전송 | 화면에서 고른 첨부를 서버가 거절해 답변이 막힘 | 화면과 서버가 같은 첨부 목록을 쓰도록 맞춤 |
-| 정상적인 보완 대사를 사용 | 문장 수와 물음표 제한에 걸려 답변이 막힘 | 표현 검사와 게임 진행 검사를 나누고, 실패할 때 쓸 대사도 수정 |
+| The player says they have already stopped an additional payment | The AI recommends an action the player has already taken | Added the player’s completed actions and the current scenario stage to the prompt |
+| The player tells the real Junho about an impersonation attempt | The AI tells the player to verify the information with another contact, even though they are speaking with Junho | Updated responses to account for what the character knows and what the player has already done |
+| The player attaches an “investment return proof” post when messaging Jisoo | The server rejects an attachment selected in the interface, preventing a response | Aligned the attachment lists used by the interface and server |
+| A valid follow-up line is entered | Validation rules about sentence count and question marks block the response | Separated language checks from game-progression checks and revised fallback dialogue |
 
-AI는 캐릭터의 답변을 만들고, 게임 엔진은 사건·잔액·결말을 관리합니다.
+The AI generates character dialogue, while the game engine controls scenario state, balances, and endings.
 
-[게임 실행](https://whatfraud.hoyhoy1227.chatgpt.site/) · [대화·맞춤 보고서·제작 과정](https://github.com/hoyhoy1227/hoyhoy1227/blob/main/projects/whatfraud.md) · [실제 오류와 수정 기록](https://github.com/hoyhoy1227/hoyhoy1227/blob/main/projects/whatfraud-errors.md)
+[Play the game](https://whatfraud.hoyhoy1227.chatgpt.site/) · [Dialogue, personalized reports, and development process](https://github.com/hoyhoy1227/hoyhoy1227/blob/main/projects/whatfraud.md) · [Issue and fix log](https://github.com/hoyhoy1227/hoyhoy1227/blob/main/projects/whatfraud-errors.md)
 
 ---
 
 <a id="bodam-childcare-ai"></a>
-## 02 · BODAM | 보육일지 검토와 주간 계획안 작성 AI 에이전트 · AI Agents for Childcare Records and Weekly Planning
+## 02 · BODAM: AI Agents for Childcare Records and Weekly Planning
 
-보육 교사의 서류 부담을 줄이기 위해 만든 AI 에이전트입니다. 어린이집 교사는 아이들이 어떻게 놀았는지 매일 기록하고, 그 기록을 바탕으로 다음 주 활동을 준비합니다. BODAM은 관찰 메모를 일지와 알림장으로 정리하고, 한 주의 일지를 검토해 다음 주 보육계획안을 만드는 일을 돕습니다.
+BODAM is an AI-assisted documentation workflow designed to reduce the administrative workload of early-childhood educators. Teachers record how children play each day and use those observations to plan activities for the following week. BODAM helps turn observation notes into daily childcare records and messages for families, then reviews a week of records to support the creation of a weekly childcare plan.
 
-> **진행 형태** · 학과 수업 · 4인 프로젝트<br>
-> **참여 역할** · 팀장(일정·의견 조율), 일지 검토·주간 계획안 생성 기능 설계·구현·테스트<br>
-> **활동 기간** · 2026.03–2026.06
+> **Format** · University course project · Four-person team<br>
+> **My role** · Team lead for scheduling and coordination; designed, implemented, and tested the record-review and weekly-plan-generation features<br>
+> **Project period** · 2026.03–2026.06
 
-### 주요 기여 및 결과 · Key Contributions & Outcomes
+### Key Contributions and Outcomes
 
-- 보육일지 검토와 주간 보육계획안 생성을 담당하는 두 AI 에이전트의 설계·구현·테스트를 맡았습니다.<br>
-  Designed, implemented, and tested two AI agents for childcare record review and weekly childcare plan generation.
-- 연령에 맞는 교육과정 자료를 먼저 참조하도록 검토 흐름을 개선했습니다. 0–2세 반은 표준보육과정, 3–5세 반은 누리과정을 기준으로 삼았습니다.<br>
-  Updated the review workflow to retrieve the applicable curriculum first: Korea’s Standard Childcare Curriculum for ages 0–2 and Nuri Curriculum for ages 3–5.
-- Google Apps Script를 활용해 반별 Word 양식으로 주간 계획안을 생성했습니다.<br>
-  Generated class-specific weekly plans in Word format using Google Apps Script.
+- Designed, implemented, and tested two AI agents: one for reviewing childcare records and another for generating weekly childcare plans.
+- Improved the review workflow so it retrieves the applicable curriculum before evaluating records: Korea’s Standard Childcare Curriculum for children aged 0–2, and the Nuri Curriculum for children aged 3–5.
+- Used Google Apps Script to generate weekly plans in Word format for individual classes.
 
-### 보육 교사의 필수 서류 작성을 돕는 세 에이전트 · Three Agents for Childcare Documentation
+### Three Agents for Childcare Documentation
 
-| 담당 에이전트 | 교사가 받는 결과 |
+| Agent | Output for teachers |
 | --- | --- |
-| 일지·알림장 작성 | 관찰 메모를 정리한 일일 보육일지와 가정에 보낼 알림장 |
-| 보육일지 검토 | 5일 동안의 기록에서 연령별 기준에 맞는 부분과 보완할 점을 짚은 보고서 |
-| 주간 계획안 작성 | 검토 보고서의 제안을 반영한 반별 Word 계획안 |
+| Daily record and family-message writer | A daily childcare record organized from observation notes, plus a message that can be shared with a child’s family |
+| Childcare-record reviewer | A report reviewing five days of records against age-appropriate criteria and identifying areas to improve |
+| Weekly-plan writer | A class-specific Word document for the coming week that can incorporate suggestions from the review |
 
-### 교사가 받는 결과물 · What Teachers Receive
+### What Teachers Receive
 
-- **보육일지 검토 보고서**는 연령별 놀이시간 기준을 충족했는지 알려 주고, 일지에서 보완할 내용을 제안합니다. 놀이시간을 채웠더라도 다음 놀이에서 교사가 어떤 도움을 줄지 빠져 있으면 그 부분을 짚어 줍니다.
-- **주간 Word 계획안**에는 검토에서 제안한 활동을 반영할 수 있습니다. 예를 들어 월요일 바깥놀이로 비눗방울 놀이를 넣고, 날씨가 좋지 않을 때 대신할 실내 공 굴리기·풍선 추적을 같은 칸에 따로 적습니다.
+- **Childcare-record review report:** Checks whether the records meet age-appropriate play-time guidelines and suggests improvements. For example, it can flag a record that reports enough play time but does not explain how the teacher will support children during the next play activity.
+- **Weekly Word plan:** Can incorporate activities suggested by the review. For example, Monday’s outdoor activity might be bubble play, with indoor alternatives—such as rolling a ball or following a balloon—listed separately in case of poor weather.
 
-### AI가 반에 맞는 기준을 먼저 찾도록 설계했습니다 · Retrieving Age-Appropriate Standards First
+### Retrieving Age-Appropriate Standards First
 
-초기 테스트에서 AI가 일지에 적힌 놀이를 읽고도 필요한 놀이시간을 채웠는지 놓치는 경우가 있었습니다. 두 기능을 맡아 Dify에 GPT API를 연결하고, 0–2세 반은 표준보육과정, 3–5세 반은 누리과정 자료를 먼저 찾도록 흐름을 바꿨습니다. 일지의 바깥놀이 시간과 하루 전체 놀이시간을 따로 살피고, 계획안 초안도 놀이시간과 활동 구성을 점검한 뒤 Google Apps Script로 반별 Word 양식에 담았습니다.
+In early tests, the AI sometimes missed whether the recorded activities met the required play-time guidelines, even when the activities were described in the records. I worked on both the review and planning features, connecting the GPT API through Dify and changing the workflow to retrieve the relevant curriculum first. The review distinguishes outdoor play time from total daily play time. It then checks a draft plan’s time allocation and activity mix before Google Apps Script places it into a class-specific Word template.
 
-팀원들과 세 기능의 테스트 결과를 공유했습니다. 일지 작성 기능에는 피드백을 전달하고, 제가 맡은 두 기능(보육일지 검토, 주간 계획안 작성)에는 팀 의견을 반영해 지시문과 점검 항목을 수정했습니다.
+I shared test results for all three agents with the team. I passed feedback to the agent responsible for record writing and incorporated team feedback into the prompts and validation checklist for the two features I owned: record review and weekly-plan generation.
 
-[발표자료](https://app.notion.com/p/41f1f16ffcf08108ba37d21ec7d3a67f)
+[Presentation materials](https://app.notion.com/p/41f1f16ffcf08108ba37d21ec7d3a67f)
 
 ---
 
 <a id="ksl-gloss-generation"></a>
-## 03 · [한국어 → 한국수어(KSL) Gloss](https://github.com/molba2see/adv-pj-a/tree/llm2-v4-to-v8-improvements/llm) | Korean-to-KSL Gloss Generation
+## 03 · [Korean-to-KSL Gloss Generation](https://github.com/molba2see/adv-pj-a/tree/llm2-v4-to-v8-improvements/llm)
 
-한국어 문장을 수어 단어의 글 표기인 Gloss로 바꾸는 모델을 개발했습니다. 어떤 문법이 쓰였는지도 문법서 근거와 함께 설명합니다.
+This project developed a model that converts Korean sentences into KSL gloss: a written representation of sign-language signs and grammatical features. The system also identifies grammatical constructions and provides explanations with references to a KSL grammar resource. Gloss is a linguistic notation, not a word-for-word translation or a complete visual representation of a signed utterance.
 
-> **진행 형태** · 교내 인공지능 학회 X:AI 팀 프로젝트<br>
-> **참여 역할** · 데이터 수집·정리, 오류 분석 및 모델 파인튜닝<br>
-> **활동 기간** · 2026.07–2026.08
+> **Format** · X:AI university AI society team project<br>
+> **My role** · Data collection and preparation, error analysis, and model fine-tuning<br>
+> **Project period** · 2026.07–2026.08
 
-### 주요 기여 및 결과 · Key Contributions & Outcomes
+### Key Contributions and Outcomes
 
-- pko-T5-base 모델을 LoRA로 파인튜닝해 한국어 문장을 한국수어 Gloss로 변환했습니다.<br>
-  Fine-tuned pko-T5-base with LoRA to convert Korean sentences into Korean Sign Language (KSL) gloss.
-- 동일한 평가 자료에서 팀 모델의 단어 오류율(WER)이 v4의 0.6400에서 v8의 0.5391로 낮아졌습니다.<br>
-  On the same evaluation set, the team model’s Word Error Rate (WER) decreased from 0.6400 in v4 to 0.5391 in v8.
-- 700개 평가 행을 695개 고유 문장으로 묶고 복수 정답을 반영해 평가했습니다.<br>
-  The evaluation grouped 700 rows into 695 unique sentences and accounted for multiple references per sentence.
-- 학습 데이터 수집·정리, 오류 분석, 파인튜닝 실험 개선에 참여했습니다.<br>
-  Contributed to training-data collection and preparation, error analysis, and fine-tuning experiments.
+- Fine-tuned pko-T5-base with LoRA to convert Korean sentences into KSL gloss.
+- On the same evaluation set, the team model’s Word Error Rate (WER) decreased from 0.6400 in v4 to 0.5391 in v8. WER measures word-level insertions, deletions, and substitutions against reference glosses; a lower score means fewer such errors on this evaluation set.
+- Grouped 700 evaluation rows into 695 unique Korean sentences and accounted for multiple reference glosses per sentence.
+- Contributed to collecting and preparing training data, analyzing model errors, and improving fine-tuning experiments.
 
-### 한국어와 수어는 어순이 어떻게 다를까 · Comparing Korean and KSL Word Order
+### How Korean and KSL Can Differ in Word Order
 
-| 한국어 문장 | 한국수어 Gloss · 문법서 예시 |
+The example below illustrates a difference in question formation: the question word “why,” which appears near the beginning of the Korean sentence, appears at the end of the KSL grammar example. Raised eyebrows and widened eyes also mark the question.
+
+| English meaning of the Korean example | Simplified order in the cited KSL grammar example |
 | --- | --- |
-| **왜** 아직 도착하지 않았나요? | [도착하다] [아직] **[왜]** |
+| “Why have you not arrived yet?” | ARRIVE · NOT-YET · WHY |
 
-한국어 예시에서 앞에 있던 ‘왜’가 수어 예시에서는 문장 끝에 옵니다. 눈썹을 올리고 눈을 크게 뜨는 표정도 의문을 나타냅니다. 한국어 문장은 예문의 뜻을 풀어 썼습니다. [국립국어원 《2020 한국수어 문법 연구》 90쪽](https://www.korean.go.kr/front/reportData/reportDataView.do?mn_id=207&report_seq=1042)
+The English sentence conveys the meaning of the Korean example; the gloss order is simplified for readers of this portfolio. Source: National Institute of Korean Language, *A Study of Korean Sign Language Grammar (2020)*, p. 90 ([publication page](https://www.korean.go.kr/front/reportData/reportDataView.do?mn_id=207&report_seq=1042)).
 
-### 모델이 바꾼 문장과 함께 제공하는 설명 · Model Output with Grammar Explanations
+### Model Output and Grammar Explanations
 
-| 한국어 입력 | 모델의 Gloss 출력 |
+The model can pair a generated gloss with an explanation of the grammar it identified. The example below is an English rendering of the gloss sequence, included to make the output easier to understand; the model itself generates Korean gloss tokens.
+
+| English meaning of the input | Simplified English rendering of the model’s gloss |
 | --- | --- |
-| 친구가 같이 가자고 말했어요. | `친구1 함께1 가다1 말하다1` |
+| “My friend said, ‘Let’s go together.’” | FRIEND1 · TOGETHER1 · GO1 · SAY1 |
 
-직접 만든 문장의 실험 기록입니다. ‘친구가 말했다’는 인용과 ‘같이 가자’는 제안을 찾고, 문법서 3.4절 ‘청유문’ 175쪽을 근거로 보여 줍니다. 문장에서 부정·의문 같은 표현을 찾아 관련 문법서 항목과 쪽수를 제공하는 기능도 만들었습니다. [모델 출력과 문법 설명 기록](https://github.com/molba2see/adv-pj-a/tree/llm2-v4-to-v8-improvements/llm#문법-설명-계층-개선)
+This experiment used a sentence written for testing. The system identifies the reported speech (“my friend said”) and the suggestion (“let’s go together”), then cites section 3.4, “Suggestions,” p. 175 of the grammar resource. It can also identify constructions such as negation and questions and provide related grammar sections and page numbers. [Model output and grammar-explanation improvements](https://github.com/molba2see/adv-pj-a/tree/llm2-v4-to-v8-improvements/llm)
 
-### 입력에 없던 단어도 나왔다 · When the Model Generated Words Not in the Input
+### When the Model Generated Words Not in the Input
 
-입력은 실제 오류를 설명할 수 있는 비슷한 문장으로 바꿨습니다. 출력은 당시 기록의 일부입니다.
+The inputs below are English translations of example sentences used to describe the observed errors. The output fragments are rendered in English for this portfolio; they represent the meaning of the original Korean gloss tokens.
 
-| 입력 예시 → 관찰된 출력 조각 | 문제와 점검한 내용 |
+| Example input → observed output fragment | Issue and follow-up |
 | --- | --- |
-| “주말에 전시를 보러 갈래요.” → `지시1` | 초기 KE-T5에서 문장과 무관한 한 단어만 나왔습니다. 학습 문장을 외운 것인지, 새 문장도 바꿀 수 있는지 나눠 확인했습니다. |
-| “동료가 없어 혼자 점심을 먹었어요.” → `할아버지1` | 초기 KE-T5에서 입력에 없는 인물이 등장했습니다. 표기가 맞는지와 입력의 뜻을 담았는지를 따로 살폈습니다. |
-| “손짓의 뜻을 설명해 줄래요?” → `제스처 제스처` | pko-T5 v4에서 번호가 빠지고 같은 단어가 반복됐습니다. 남은 오류를 기록하고 다음 학습에서 살펴볼 항목으로 삼았습니다. |
+| “Would you like to visit an exhibition this weekend?” → `INSTRUCTION1` | An early KE-T5 model produced a single word unrelated to the sentence. I investigated whether the model was memorizing training examples or could transform unseen sentences. |
+| “I ate lunch alone because my colleague was away.” → `GRANDFATHER1` | An early KE-T5 model introduced a person who was not in the input. I checked token notation separately from whether the output preserved the input’s meaning. |
+| “Could you explain what that gesture means?” → `GESTURE · GESTURE` | pko-T5 v4 omitted numbering and repeated a word. I recorded this remaining error as an item to investigate in subsequent training. |
 
-### 모델을 만들고 학습 범위를 넓힌 과정 · Model Development and Expanded Training Data
+### Model Development and Expanded Training Data
 
-1. **변환 모델 개발** · 초기 출력 문제를 살펴본 뒤 pko-T5에 LoRA를 적용하고, 결과 단어를 고르는 출력층도 학습했습니다. 같은 한국어 문장이 학습과 평가에 겹치지 않도록 나눴습니다. 번호가 붙는 자료와 번호 없는 자료는 나눠 처리했습니다.
-2. **v4 개발** · 기존 번호형 모델에 NIKL 2024 자료를 더해 추가 학습했습니다. 평가를 거쳐 2024·2025 자료를 처리하는 공통 번호형 모델로 선택했습니다.
-3. **v8 개선** · 2025 문장까지 학습 범위를 넓혔습니다. 2024 학습 문장의 주석을 정리하고, 자료별 학습 비중과 학습 방식, Gloss 번호 보정을 조정했습니다. 실험 기록에서 변환 오류가 줄었지만, 모든 종류의 오류가 해결된 것은 아닙니다.
+1. **Initial conversion model:** After examining early output problems, I applied LoRA to pko-T5 and trained the output layer that selects gloss tokens. I split the data to prevent the same Korean sentence from appearing in both training and evaluation. Numbered and unnumbered gloss data were processed separately.
+2. **v4:** Added data from the National Institute of Korean Language’s 2024 corpus to the existing numbered-gloss model. Following evaluation, this became the shared numbered-gloss model for processing 2024 and 2025 data.
+3. **v8 improvements:** Expanded training to include 2025 sentences. The team cleaned annotations in 2024 training sentences and adjusted data balance, training methods, and gloss-number corrections. Experiment logs showed fewer conversion errors, but not every type of error was resolved.
 
-같은 평가 자료 700행을 한국어 입력 기준으로 묶고, 서로 다른 문장 695개를 복수 정답 기준으로 평가했습니다. 팀 모델의 단어 오류율(WER)은 v4의 0.6400에서 v8의 0.5391로 낮아졌습니다.
+For evaluation, the 700 rows were grouped by Korean input into 695 unique sentences and assessed against multiple references where available. The team model’s WER decreased from 0.6400 in v4 to 0.5391 in v8.
 
-학습 자료에는 국립국어원 모두의 말뭉치 [「한국수어-한국어 병렬 말뭉치」](https://kli.korean.go.kr/corpus/)(2024·2025)를 사용했습니다.
+The training data came from the National Institute of Korean Language’s [Korean Sign Language–Korean Parallel Corpus](https://kli.korean.go.kr/corpus/) (2024 and 2025).
 
-[모델 개발·평가 조건·전체 실험 기록](https://github.com/hoyhoy1227/hoyhoy1227/blob/main/projects/ksl-gloss.md) · [오류와 대응](https://github.com/hoyhoy1227/hoyhoy1227/blob/main/projects/ksl-gloss-errors.md)
+[Model development, evaluation setup, and experiment log](https://github.com/hoyhoy1227/hoyhoy1227/blob/main/projects/ksl-gloss.md) · [Issue and response log](https://github.com/hoyhoy1227/hoyhoy1227/blob/main/projects/ksl-gloss-errors.md)
 
 ---
 
 <a id="brokerage-text-analysis"></a>
-## 04 · 증권사 텍스트 데이터 분석 | Text Analysis of Brokerage Blogs and Investor Forums
+## 04 · Text Analysis of Brokerage Blogs and Investor Forums
 
-증권사가 주로 다룬 주제와 투자자가 관심을 보인 이슈를 살피기 위해, 국내 증권사 5곳의 공식 블로그와 종목토론방 글을 분석했습니다.
+This four-person course project examined the topics promoted by Korean securities firms and the issues that attracted investor attention. We collected and analyzed posts from the official blogs of five Korean brokerages and public investor discussion boards for individual stocks.
 
-> **진행 형태** · 텍스트 데이터 분석 수업 · 4인 프로젝트<br>
-> **참여 역할** · 블로그 데이터 수집·분석, 종목토론방 데이터 분석<br>
-> **활동 기간** · 2026.03–2026.06
+> **Format** · Text analytics course project · Four-person team<br>
+> **My role** · Collected and analyzed brokerage blog data; analyzed investor discussion-board posts<br>
+> **Project period** · 2026.03–2026.06
 
-### 주요 기여 및 결과 · Key Contributions & Outcomes
+### Key Contributions and Outcomes
 
-- 국내 증권사 5곳의 공식 블로그 게시글 14,279건과 종목토론방 게시글 7,880건을 수집·분석했습니다.<br>
-  Collected and analyzed 14,279 official blog posts from five Korean brokerages and 7,880 investor-forum posts.
-- 토픽 모델링과 감성 분석을 활용해 증권사별 콘텐츠 주제와 투자자 반응을 비교했습니다.<br>
-  Compared brokerage content themes and investor responses using topic modeling and sentiment analysis.
-- 반응 수 상위 10%에 해당하는 기준(추천·비추천·댓글 합계 14건 이상)을 충족한 게시글은 842건이며, 5개사 모두 평균 감성 점수가 0보다 낮았습니다.<br>
-  We identified 842 high-engagement posts using a threshold of 14+ combined recommendations, dislikes, and comments (the top 10% by engagement). Their mean sentiment scores were negative across all five brokerages.
+- Collected and analyzed 14,279 official blog posts from five Korean brokerages and 7,880 investor-forum posts.
+- Compared brokerage content themes and investor responses using topic modeling and sentiment analysis.
+- Identified 842 high-engagement posts using a threshold of 14 or more combined recommendations, dislikes, and comments. This threshold corresponded to the top 10% by engagement; the mean sentiment score for these posts was below zero for all five brokerages.
 
-### 데이터를 모으고, 비교할 기준을 정리했습니다 · Data Collection and Analysis Approach
+### Data Collection and Analysis Approach
 
-Python·Selenium으로 공식 블로그 14,279건을 수집하고, 회사마다 다른 페이지 구조에 맞춰 수집 코드를 조정했습니다. 반복 안내 문구와 공통적인 금융 단어가 회사별 차이를 가리지 않도록 워드클라우드를 확인하며 불용어를 보완한 뒤, 토픽 모델링과 함께 주제를 비교했습니다.
+I used Python and Selenium to collect 14,279 official blog posts and adapted the collection code to account for differences in each company’s page structure. To prevent boilerplate and common finance terms from obscuring company-specific topics, I reviewed word clouds and refined the stop-word list before comparing topics with topic modeling.
 
-종목토론방 7,880건에서는 주요 표현과 사전 기반 감성 점수를 분석하고, 추천·비추천·댓글을 집계했습니다. 주가와 기업 이슈, 글 작성 시간대에 따른 반응을 함께 살폈습니다.
+For the 7,880 investor-forum posts, I analyzed frequently used expressions, dictionary-based sentiment scores, recommendations, dislikes, and comments. I also examined how responses varied with stock prices, company-related events, and posting time.
 
-### 블로그에서는 회사별 리서치 방향을 확인했습니다 · Insights from Brokerage Blogs
+### Brokerage Blogs: Differences in Research Focus
 
-공통적인 금융 단어를 정리하자 회사별 리서치 방향이 드러났습니다. 삼성은 시장·거시경제, 미래에셋은 산업·기업 분석, NH는 노후·금융지식 등 자산관리 콘텐츠가 특징적이었습니다. 한화는 ETF·수출, 키움은 미국 시장·기술주를 많이 다뤘습니다.
+After filtering common financial terms, the analysis showed different areas of emphasis across firms. Samsung posts focused more on markets and macroeconomics; Mirae Asset on industry and company analysis; and NH on retirement and financial knowledge, including wealth-management content. Hanwha frequently covered ETFs and exports, while Kiwoom focused more on U.S. markets and technology stocks.
 
-### 종목토론방에서는 관심 이슈와 반응을 함께 읽었습니다 · Investor Interests and Reactions in Discussion Forums
+### Investor Forums: Topics and Reactions
 
-삼성 토론방에서는 배당·주가 상승 기대와 추천 우세가, 한화에서는 두나무·비트코인 이슈와 비추천 반응이 두드러졌습니다. 같은 증권주라도 투자자가 주목하는 이슈와 반응이 회사별로 달랐습니다.
+Samsung-related discussions featured dividends, expectations of rising share prices, and a larger share of recommendations. Hanwha-related discussions more often focused on Dunamu and Bitcoin and showed more dislikes. Even among posts about securities firms, investors focused on different issues and responded differently depending on the company.
 
-추천·비추천·댓글 합계가 14건 이상인 글은 842건이었습니다. 전체 글의 반응 수에서 상위 10%에 해당하는 기준값을 적용한 결과로, 이 글들의 평균 감성 점수는 5개사 모두 0보다 낮았습니다. 추천이 많다고 글의 내용까지 긍정적이라고 볼 수는 없었습니다. 글에 담긴 감정과 다른 사람의 반응을 함께 읽어야 한다는 점을 확인했습니다.
+There were 842 posts with at least 14 combined recommendations, dislikes, and comments. This cutoff represented the top 10% of posts by engagement. Despite their higher engagement, the average sentiment score for these posts was below zero for all five firms. The result illustrates why engagement should not be treated as a direct measure of positive sentiment: it is useful to examine the language of a post alongside how other users reacted to it.
 
-[발표 자료와 전체 분석](https://app.notion.com/p/9c428e602e8c47c98ea96ea5edb8d5d9?source=copy_link)
+[Presentation and full analysis](https://app.notion.com/p/9c428e602e8c47c98ea96ea5edb8d5d9?source=copy_link)
 
 ---
 
 <a id="project-archive"></a>
-## 프로젝트 기록 · Project Archive
+## Project Archive
 
-[GitHub](https://github.com/hoyhoy1227) · [Notion](https://app.notion.com/p/4091f16ffcf08115a1a7f27daf54e656)
+[GitHub profile](https://github.com/hoyhoy1227) · [Portfolio materials on Notion](https://app.notion.com/p/4091f16ffcf08115a1a7f27daf54e656)
